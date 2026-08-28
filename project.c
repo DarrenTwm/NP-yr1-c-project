@@ -24,7 +24,7 @@ printf("How many people are staying\n($15 extra fee for Adults per night)\n($12 
 printf("Adult: ");
 scanf(" %d",r1);
 printf("Child(1-12): ");
-scanf(" %d,&r2);
+scanf(" %d",&r2);
   de();
 printf("\n");
 
@@ -42,3 +42,83 @@ printf("\n");
 printf("Does your booking land in June, July or august\n[y/n] (Summer peak Fee +$30)\n");
 pritnf("Summer bookings: ");
 scanf(" %c",&r4);
+de();
+printf("\n");
+if (r4 != 'y' && r4 != 'n' && r4 != 'Y' && r4 != 'N')
+{
+  printf("invalid input!!!!!!!!!!!!!!!(Try Again!!!)\n");
+  return;
+}
+else
+{
+   printf("Does your booking land in Nov,Dec or Jan?\n[y/n] (Winter peak fee plus ski fee +80)\n");
+   printf("Winter ski bundle booking: ");
+   scanf("  %c",&r5);
+   de();
+   printf("\n");
+   if (r5 != 'y' && r5 != 'n' && r5 != 'Y' && r5 != 'N')
+{
+    printf("invalid input!!!!!!!!!!!!!!(Try Again!)\n");
+    return;
+}
+}
+  if (r4 == 'y' && r5 == 'y' || r4 == 'Y' && r5 == 'Y')
+{
+if(r6 <= 40)
+{
+printf("\n");
+printf("                                 Invalid input!!!!!!!!!!!!!!!!!");
+return;
+}
+}
+printf("Do you need transport from the airport? \n(+$9) [y/n]: \n");
+printf("Transport:");
+scanf(" %c",&r7);
+de();
+if ( r7 != 'y' && r7 != 'n' && r7 != 'Y' && r7 != 'N')
+{
+printf("invalid input!!!!!!!!!!!!(Try Again!!!)\n");
+return;
+}
+
+if ( r4 == 'y' &&  r5 == 'y' &&  r7 == 'y' || r4 == 'Y' && r5 == 'Y' && r7 == 'Y')
+{
+  price = r6 * ((15*r1) + (12*r2) + (90*r3)) + (30) + (80) + (9);
+}
+else if ( r4 == 'y' &&  r5 == 'y' &&  r7 == 'n' || r4 == 'Y' && r5 == 'Y' && r7 == 'N')
+{
+  price = r6 * ((15*r1) + (12*r2) + (90*r3)) + (30) + (80) ;
+}
+else if ( r4 == 'y' &&  r5 == 'n' &&  r7 == 'y' || r4 == 'Y' && r5 == 'N' && r7 == 'Y')
+{
+  price = r6 * ((15*r1) + (12*r2) + (90*r3)) + (30) + (9) ;
+}
+else if ( r4 == 'y' &&  r5 == 'N' &&  r7 == 'N' || r4 == 'Y' && r5 == 'N' && r7 == 'N')
+{
+  price = r6 * ((15*r1) + (12*r2) + (90*r3)) + (30) ;
+}
+else if ( r4 == 'n' &&  r5 == 'y' &&  r7 == 'y' || r4 == 'N' && r5 == 'Y' && r7 == 'Y')
+{
+  price = r6 * ((15*r1) + (12*r2) + (90*r3)) + (80) + (9);
+}
+else if ( r4 == 'n' &&  r5 == 'y' &&  r7 == 'n' || r4 == 'N' && r5 == 'Y' && r7 == 'N')
+{
+  price = r6 * ((15*r1) + (12*r2) + (90*r3))  + (80) ;
+}
+else if ( r4 == 'n' &&  r5 == 'n' &&  r7 == 'y' || r4 == 'N' && r5 == 'N' && r7 == 'Y')
+{
+  price = r6 * ((15*r1) + (12*r2) + (90*r3))  + (9);
+}
+else if ( r4 == 'n' &&  r5 == 'n' &&  r7 == 'n' || r4 == 'N' && r5 == 'N' && r7 == 'N')
+{
+  price = r6 * ((15*r1) + (12*r2) + (90*r3)) ;
+}
+int room_num = rand() % 100000;
+while(price>0)
+{
+if (r7 == 'y' || r7 == 'Y')
+{
+printf("Please enter the time of arrival (24hr)\n");
+printf("Time: ");
+scanf(" %f",&r8);
+de();
