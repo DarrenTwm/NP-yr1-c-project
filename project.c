@@ -1,14 +1,14 @@
 #include<stdio.h>
 #include<stdlib.h>
-#include<time>
+#include<time.h>
 
 void total (void);
 void message (void);
 void de(void);
 
-void  main(void)
+void main(void)
 {
-  strand(time(NULL));
+  srand(time(NULL));
 total();
 }
 void total(void)
@@ -19,10 +19,10 @@ void total(void)
 
 printf("======================Lake Resort and Hotel======================");
 printf("\n");
-printf(\n");
+printf("\n");
 printf("How many people are staying\n($15 extra fee for Adults per night)\n($12 for Child per night)\n");
 printf("Adult: ");
-scanf(" %d",r1);
+scanf(" %d",&r1);
 printf("Child(1-12): ");
 scanf(" %d",&r2);
   de();
@@ -35,12 +35,12 @@ de();
 printf("\n");
 printf("How many day will you be staying: \n");
 printf("Days: ");
-scnaf(" %d",&r6);
+scanf(" %d",&r6);
 de();
 printf("\n");
 
 printf("Does your booking land in June, July or august\n[y/n] (Summer peak Fee +$30)\n");
-pritnf("Summer bookings: ");
+printf("Summer bookings: ");
 scanf(" %c",&r4);
 de();
 printf("\n");
@@ -126,7 +126,7 @@ printf("Your total is $%.2f\n",price);
 printf("Your booking number:%5d\n",room_num);
 de();
 printf("\n");
-printf("Your driver would be picking you up at the airport at %.2hr!\n",r8);
+printf("Your driver would be picking you up at the airport at %.2fhr!\n",r8);
 printf("\n");
 printf("Ride detials will be sent to you one week before your stay!\n");
 de();
@@ -155,7 +155,7 @@ void message(void)
   printf("                   Thankyou for choosing Lake Resort and Hotel,\n");
   printf("                   we look foward to your stay with us!\n");
   printf("\n");
-  printf("~Lake Resort and Hotel.\n")
+  printf("~Lake Resort and Hotel.\n");
     }
 void de(void)
 {
