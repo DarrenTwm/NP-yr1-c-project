@@ -122,3 +122,43 @@ printf("Please enter the time of arrival (24hr)\n");
 printf("Time: ");
 scanf(" %f",&r8);
 de();
+printf("Your total is $%.2f\n",price);
+printf("Your booking number:%5d\n",room_num);
+de();
+printf("\n");
+printf("Your driver would be picking you up at the airport at %.2hr!\n",r8);
+printf("\n");
+printf("Ride detials will be sent to you one week before your stay!\n");
+de();
+message();
+  return;
+}
+else
+{
+   printf("\n");
+   de();
+   printf("Your total is $%.2f\n",price);
+   printf("Your booking number:%5d\n",room_num);
+   de();
+}
+message();
+return;
+}
+}
+void message(void)
+{
+  printf("\n");
+  printf("\n");
+  printf("\n");
+  printf("\n");
+  printf("Dear valued guest:\n");
+  printf("                   Thankyou for choosing Lake Resort and Hotel,\n");
+  printf("                   we look foward to your stay with us!\n");
+  printf("\n");
+  printf("~Lake Resort and Hotel.\n")
+    }
+void de(void)
+{
+  printf("======================================================================\n");
+}
+  
